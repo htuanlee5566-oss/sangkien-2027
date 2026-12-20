@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "fullName": "Nguyễn Thế Hùng",
+      "rank": "Đại úy",
+      "role": "admin",
+      "avatar": "",
+      "status": true
+    },
+    {
+      "id": "2",
+      "username": "user01",
+      "password": "123456",
+      "fullName": "Nguyễn Văn An",
+      "rank": "Trung úy",
+      "role": "user",
+      "avatar": "",
+      "status": true
+    }
+  ],
+  "donvi": [
+    {
+      "id": "DV001",
+      "tenDonVi": "Đại đội 7",
+      "capDonVi": "Đại đội",
+      "donViCha": "DV002"
+    },
+    {
+      "id": "DV002",
+      "tenDonVi": "Tiểu đoàn 2",
+      "capDonVi": "Tiểu đoàn",
+      "donViCha": "DV003"
+    },
+    {
+      "id": "DV003",
+      "tenDonVi": "Trung đoàn 141",
+      "capDonVi": "Trung đoàn",
+      "donViCha": null
+    }
+  ],
+  "capbac": [
+    {
+      "id": "CB001",
+      "tenCapBac": "Binh nhì",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 1
+    },
+    {
+      "id": "CB002",
+      "tenCapBac": "Binh nhất",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 2
+    },
+    {
+      "id": "CB003",
+      "tenCapBac": "Hạ sĩ",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 3
+    },
+    {
+      "id": "CB004",
+      "tenCapBac": "Trung sĩ",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 4
+    },
+    {
+      "id": "CB005",
+      "tenCapBac": "Thượng sĩ",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 5
+    },
+    {
+      "id": "CB006",
+      "tenCapBac": "Thiếu úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 6
+    },
+    {
+      "id": "CB007",
+      "tenCapBac": "Trung úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 7
+    },
+    {
+      "id": "CB008",
+      "tenCapBac": "Thượng úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 8
+    },
+    {
+      "id": "CB009",
+      "tenCapBac": "Đại úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 9
+    }
+  ],
+  "chucvu": [
+    {
+      "id": "CV001",
+      "tenChucVu": "Trung đội trưởng"
+    },
+    {
+      "id": "CV002",
+      "tenChucVu": "Trung đội phó"
+    },
+    {
+      "id": "CV003",
+      "tenChucVu": "Đại đội trưởng"
+    },
+    {
+      "id": "CV004",
+      "tenChucVu": "Đại đội phó"
+    }
+  ],
+  "quannhan": [
+    {
+      "id": "QN001",
+      "hoTen": "Nguyễn Văn An",
+      "ngaySinh": "1995-05-20",
+      "gioiTinh": "Nam",
+      "soHieu": "19.043.218",
+      "capBacId": "CB007",
+      "chucVuId": "CV001",
+      "donViId": "DV001",
+      "queQuan": "Hà Nội",
+      "soDienThoai": "0900000001",
+      "trangThai": "Đang công tác",
+      "anhDaiDien": ""
+    }
+  ],
+  "danhgia": []
+}
