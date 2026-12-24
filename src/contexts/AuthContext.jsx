@@ -16,19 +16,11 @@ export function AuthProvider({ children }) {
   // Kiểm tra phiên đăng nhập khi mở ứng dụng
   useEffect(() => {
     const checkAuth = async () => {
-      const token = localStorage.getItem("accessToken");
-
-      if (!token) {
-        setLoading(false);
-        return;
-      }
-
       try {
         const data = await axiosClient.get("/auth/me");
         setUser(data.user);
         localStorage.setItem("user", JSON.stringify(data.user));
       } catch {
-        localStorage.removeItem("accessToken");
         localStorage.removeItem("user");
         setUser(null);
       } finally {
@@ -56,13 +48,12 @@ export function AuthProvider({ children }) {
       password,
     });
 
-    const { accessToken, user } = data;
+    const { user } = data;
 
-    if (!accessToken || !user) {
+    if (!user) {
       throw new Error("Dữ liệu đăng nhập không hợp lệ!");
     }
 
-    localStorage.setItem("accessToken", accessToken);
     localStorage.setItem("user", JSON.stringify(user));
 
     setUser(user);
@@ -72,7 +63,6 @@ export function AuthProvider({ children }) {
 
   // Đăng xuất
   const logout = () => {
-    localStorage.removeItem("accessToken");
     localStorage.removeItem("user");
     setUser(null);
   };
@@ -91,3 +81,4 @@ export function AuthProvider({ children }) {
     </AuthContext.Provider>
   );
 }
+export default AuthContext;

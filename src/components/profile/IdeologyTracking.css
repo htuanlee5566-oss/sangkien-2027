@@ -1,0 +1,380 @@
+
+.ideology-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ideology-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.ideology-heading h3 {
+  margin: 0 0 7px;
+  color: #183b2b;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.ideology-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ideology-heading-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #28734b;
+  background: #eaf5ee;
+  border-radius: 12px;
+}
+
+.ideology-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #edf0ed;
+  color: #28734b;
+}
+
+.ideology-section-title h4 {
+  margin: 0;
+  color: #263d30;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ideology-soldier-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 18px;
+}
+
+.ideology-soldier-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ideology-soldier-grid span,
+.ideology-stat-card span {
+  color: #7b8794;
+  font-size: 12px;
+}
+
+.ideology-soldier-grid strong {
+  color: #273b30;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ideology-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ideology-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.ideology-stat-card > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.ideology-stat-card strong {
+  color: #263d30;
+  font-size: 18px;
+}
+
+.ideology-stat-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.ideology-stat-icon.blue {
+  color: #2563a8;
+  background: #eaf2fc;
+}
+
+.ideology-stat-icon.green {
+  color: #16804b;
+  background: #e8f5ed;
+}
+
+.ideology-stat-icon.orange {
+  color: #c47720;
+  background: #fff4e5;
+}
+
+.ideology-stat-icon.red {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+.ideology-normal {
+  color: #16804b !important;
+}
+
+.ideology-attention {
+  color: #c47720 !important;
+}
+
+.ideology-complex {
+  color: #dc2626 !important;
+}
+
+.ideology-neutral {
+  color: #64748b !important;
+}
+
+.ideology-latest-content {
+  padding-top: 17px;
+}
+
+.ideology-latest-top,
+.ideology-record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ideology-latest-top > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.ideology-latest-date,
+.ideology-record-date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #84918a;
+  font-size: 12px;
+}
+
+.ideology-latest-top strong {
+  color: #263d30;
+  font-size: 14px;
+}
+
+.ideology-latest-content > p {
+  margin: 14px 0;
+  color: #526158;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ideology-latest-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid #edf0ed;
+  color: #84918a;
+  font-size: 12px;
+}
+
+.ideology-latest-footer strong {
+  color: #475569;
+}
+
+.ideology-level {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ideology-level.ideology-normal {
+  background: #e8f5ed;
+}
+
+.ideology-level.ideology-attention {
+  background: #fff4e5;
+}
+
+.ideology-level.ideology-complex {
+  background: #fef2f2;
+}
+
+.ideology-level.ideology-neutral {
+  background: #f1f5f9;
+}
+
+.ideology-count {
+  margin-left: auto;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: #28734b;
+  background: #eaf5ee;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ideology-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 40px 20px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.ideology-empty strong {
+  color: #475569;
+  font-size: 14px;
+}
+
+.ideology-empty span {
+  max-width: 360px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.ideology-record-list {
+  display: flex;
+  flex-direction: column;
+  padding-top: 8px;
+}
+
+.ideology-record {
+  display: flex;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.ideology-record:last-child {
+  border-bottom: none;
+}
+
+.ideology-record-number {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #28734b;
+  background: #eaf5ee;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ideology-record-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.ideology-record-header h5 {
+  margin: 8px 0 14px;
+  color: #263d30;
+  font-size: 14px;
+}
+
+.ideology-record-block {
+  margin-bottom: 11px;
+  padding: 12px 13px;
+  background: #f7faf8;
+  border-radius: 8px;
+}
+
+.ideology-record-block strong {
+  color: #475569;
+  font-size: 12px;
+}
+
+.ideology-record-block p {
+  margin: 7px 0 0;
+  color: #526158;
+  font-size: 13px;
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+.ideology-record-result {
+  margin-top: 13px;
+  padding: 13px;
+  border-left: 3px solid #28734b;
+  background: #f0f7f2;
+  border-radius: 0 8px 8px 0;
+}
+
+.ideology-record-result div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #28734b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ideology-record-result p {
+  margin: 8px 0 0;
+  color: #526158;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ideology-record-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 13px;
+  color: #84918a;
+  font-size: 12px;
+}
+
+.ideology-record-footer strong {
+  color: #475569;
+}
+
+@media (max-width: 900px) {
+  .ideology-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ideology-soldier-grid,
+  .ideology-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ideology-latest-top,
+  .ideology-record-header {
+    flex-direction: column;
+  }
+}

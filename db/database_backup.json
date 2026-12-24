@@ -1,0 +1,440 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "fullName": "Nguyễn Thế Hùng",
+      "rank": "Đại úy",
+      "role": "admin",
+      "avatar": "",
+      "status": true
+    },
+    {
+      "id": "2",
+      "username": "user01",
+      "password": "123456",
+      "fullName": "Nguyễn Văn An",
+      "rank": "Trung úy",
+      "role": "user",
+      "avatar": "",
+      "status": true
+    }
+  ],
+  "donvi": [
+    {
+      "id": "DV001",
+      "tenDonVi": "Đại đội 7",
+      "capDonVi": "Đại đội",
+      "donViCha": "DV002"
+    },
+    {
+      "id": "DV002",
+      "tenDonVi": "Tiểu đoàn 2",
+      "capDonVi": "Tiểu đoàn",
+      "donViCha": "DV003"
+    },
+    {
+      "id": "DV003",
+      "tenDonVi": "Trung đoàn 141",
+      "capDonVi": "Trung đoàn",
+      "donViCha": null
+    }
+  ],
+  "capbac": [
+    {
+      "id": "CB001",
+      "tenCapBac": "Binh nhì",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 1
+    },
+    {
+      "id": "CB002",
+      "tenCapBac": "Binh nhất",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 2
+    },
+    {
+      "id": "CB003",
+      "tenCapBac": "Hạ sĩ",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 3
+    },
+    {
+      "id": "CB004",
+      "tenCapBac": "Trung sĩ",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 4
+    },
+    {
+      "id": "CB005",
+      "tenCapBac": "Thượng sĩ",
+      "nhom": "Hạ sĩ quan - Binh sĩ",
+      "thuTu": 5
+    },
+    {
+      "id": "CB006",
+      "tenCapBac": "Thiếu úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 6
+    },
+    {
+      "id": "CB007",
+      "tenCapBac": "Trung úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 7
+    },
+    {
+      "id": "CB008",
+      "tenCapBac": "Thượng úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 8
+    },
+    {
+      "id": "CB009",
+      "tenCapBac": "Đại úy",
+      "nhom": "Sĩ quan",
+      "thuTu": 9
+    }
+  ],
+  "chucvu": [
+    {
+      "id": "CV001",
+      "tenChucVu": "Trung đội trưởng"
+    },
+    {
+      "id": "CV002",
+      "tenChucVu": "Trung đội phó"
+    },
+    {
+      "id": "CV003",
+      "tenChucVu": "Đại đội trưởng"
+    },
+    {
+      "id": "CV004",
+      "tenChucVu": "Đại đội phó"
+    },
+    {
+      "id": "CV005",
+      "tenChucVu": "Chính trị viên"
+    },
+    {
+      "id": "CV006",
+      "tenChucVu": "Chính trị viên phó"
+    },
+    {
+      "id": "CV007",
+      "tenChucVu": "Tiểu đội trưởng"
+    },
+    {
+      "id": "CV008",
+      "tenChucVu": "Chiến sĩ"
+    }
+  ],
+  "ketquakiemtra": [
+    {
+      "id": "KT001",
+      "nam": 2026,
+      "maDot": "T01",
+      "tenDot": "Kiểm tra tháng 1",
+      "donViId": "DV002",
+      "ngayKiemTra": "2026-01-15",
+      "quanSu": 90,
+      "hauCanKyThuat": 85,
+      "chinhTri": 95,
+      "theLuc": 88,
+      "nhanXet": "Hoàn thành tốt nội dung kiểm tra.",
+      "nguoiKiemTra": "Nguyễn Văn Bình"
+    }
+  ],
+  "chamdiem": [
+    {
+      "id": "CD001",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "ngayViPham": "2026-12-20",
+      "thang": 12,
+      "nam": 2026,
+      "tieuChi": "Nội vụ, vệ sinh",
+      "noiDung": "Sắp xếp nội vụ chưa đúng quy định",
+      "diemTru": 1,
+      "nguoiGhiNhan": "Nguyễn Văn Bình",
+      "ghiChu": ""
+    },
+    {
+      "id": "CD1798011575044",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "ngayViPham": "2026-12-23",
+      "thang": 12,
+      "nam": 2026,
+      "tieuChi": "An toàn",
+      "noiDung": "Vi phạm quy định an toàn.",
+      "diemTru": 4.6,
+      "nguoiGhiNhan": "Tran Dat",
+      "ghiChu": ""
+    }
+  ],
+  "quannhan": [
+    {
+      "id": "QN001",
+      "hoTen": "Nguyễn Văn An",
+      "ngaySinh": "1995-05-20",
+      "gioiTinh": "Nam",
+      "soHieu": "19.043.218",
+      "cccd": "",
+      "capBacId": "CB007",
+      "chucVuId": "CV001",
+      "donViId": "DV001",
+      "queQuan": "Hà Nội",
+      "danToc": "Kinh",
+      "tonGiao": "Không",
+      "soDienThoai": "0900000001",
+      "email": "",
+      "facebook": "",
+      "trinhDoHocVan": "Đại học",
+      "trinhDoChuyenMon": "",
+      "loaiQuanNhan": "Sĩ quan",
+      "ngayNhapNgu": "",
+      "ngayVeDonVi": "",
+      "ngayVaoDang": "",
+      "ngayVaoDoan": "",
+      "chucVuDang": "",
+      "chucVuDoan": "",
+      "laDangVien": false,
+      "laDoanVien": false,
+      "trangThai": "Đang công tác",
+      "anhDaiDien": "/quan-nhan/demo.png",
+      "dacDiemGiaDinh": "",
+      "hoanCanhGiaDinh": "",
+      "lichsucongtac": [
+        {
+          "id": "LS001",
+          "quannhanId": "QN001",
+          "donViId": "DV001",
+          "capBacId": "CB007",
+          "chucVuId": "CV001",
+          "tuNgay": "2015-09-01",
+          "denNgay": "2018-08-31",
+          "noiDung": "Hoàn thành nhiệm vụ huấn luyện, sẵn sàng chiến đấu tại đơn vị.",
+          "ghiChu": "Có ý thức tổ chức kỷ luật tốt."
+        },
+        {
+          "id": "LS002",
+          "quannhanId": "QN001",
+          "donViId": "DV001",
+          "capBacId": "CB006",
+          "chucVuId": "CV001",
+          "tuNgay": "2018-09-01",
+          "denNgay": "2022-08-31",
+          "noiDung": "Tiếp tục công tác, tham gia huấn luyện và thực hiện nhiệm vụ sẵn sàng chiến đấu.",
+          "ghiChu": "Hoàn thành tốt nhiệm vụ được giao."
+        },
+        {
+          "id": "LS003",
+          "quannhanId": "QN001",
+          "donViId": "DV001",
+          "capBacId": "CB007",
+          "chucVuId": "CV001",
+          "tuNgay": "2022-09-01",
+          "denNgay": "",
+          "noiDung": "Công tác tại Đại đội 7, đảm nhiệm chức vụ Trung đội trưởng.",
+          "ghiChu": "Đang công tác."
+        }
+      ],
+      "phamChatChinhTri": "Tốt",
+      "daoDucLoiSong": "Tốt",
+      "yThucToChucKyLuat": "Tốt",
+      "trachNhiemCongTac": "Tốt",
+      "ketQuaHocTapChinhTri": "Khá",
+      "nhanXetChung": "",
+      "ghiChu": "",
+      "createdAt": "2026-12-20",
+      "updatedAt": "2026-12-20"
+    }
+  ],
+  "danhgia": [
+    {
+      "id": "DG001",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "thoiGian": "2026-12",
+      "loaiDanhGia": "Hàng tháng",
+      "nam": 2026,
+      "chinhTri": "Tốt",
+      "nhanThucChinhTri": "Tốt",
+      "ketQuaHocTap": "Khá",
+      "daoDucLoiSong": "Tốt",
+      "yThucKyLuat": "Tốt",
+      "tinhThanTrachNhiem": "Tốt",
+      "ketQuaThucHienNhiemVu": "Tốt",
+      "tinhThanDoanKet": "Tốt",
+      "uuDiem": "",
+      "hanChe": "",
+      "nguyenNhan": "",
+      "phuongHuongKhacPhuc": "",
+      "xepLoai": "Hoàn thành tốt nhiệm vụ",
+      "nguoiDanhGia": "",
+      "ngayDanhGia": "2026-12-20",
+      "trangThai": "Đã đánh giá"
+    }
+  ],
+  "lichsucongtac": [
+    {
+      "id": "LS001",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "capBacId": "CB007",
+      "chucVuId": "CV001",
+      "tuNgay": "2015-09-01",
+      "denNgay": "2018-08-31",
+      "noiDung": "Hoàn thành nhiệm vụ huấn luyện, sẵn sàng chiến đấu tại đơn vị.",
+      "ghiChu": "Có ý thức tổ chức kỷ luật tốt."
+    },
+    {
+      "id": "LS002",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "capBacId": "CB006",
+      "chucVuId": "CV001",
+      "tuNgay": "2018-09-01",
+      "denNgay": "2022-08-31",
+      "noiDung": "Tiếp tục công tác, tham gia huấn luyện và thực hiện nhiệm vụ sẵn sàng chiến đấu.",
+      "ghiChu": "Hoàn thành tốt nhiệm vụ được giao."
+    },
+    {
+      "id": "LS003",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "capBacId": "CB007",
+      "chucVuId": "CV001",
+      "tuNgay": "2022-09-01",
+      "denNgay": "",
+      "noiDung": "Công tác tại Đại đội 7, đảm nhiệm chức vụ Trung đội trưởng.",
+      "ghiChu": "Đang công tác."
+    }
+  ],
+  "tutuong": [
+    {
+      "id": "TT001",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "ngayGhiNhan": "2026-12-20",
+      "noiDung": "Qua nắm bắt, quân nhân có lập trường tư tưởng vững vàng, an tâm công tác, xác định tốt nhiệm vụ được giao; chấp hành nghiêm pháp luật Nhà nước, kỷ luật Quân đội và các quy định của đơn vị.",
+      "tinhHinhTuTuong": "Ổn định",
+      "tamTuNguyenVong": "Mong muốn tiếp tục được công tác, học tập, rèn luyện và nâng cao trình độ chuyên môn nghiệp vụ.",
+      "vanDePhatSinh": "Không có vấn đề phát sinh; tư tưởng, tình cảm và các mối quan hệ xã hội cơ bản ổn định.",
+      "bienPhapGiaiQuyet": "Cán bộ đơn vị thường xuyên quan tâm, gặp gỡ, động viên; duy trì công tác giáo dục chính trị, quản lý tư tưởng và kịp thời giải quyết những tâm tư, nguyện vọng chính đáng của quân nhân.",
+      "nguoiNamBat": "Nguyễn Văn Bình",
+      "ketQua": "Quân nhân có chuyển biến tích cực, yên tâm công tác, xác định tốt trách nhiệm, quyết tâm hoàn thành nhiệm vụ được giao.",
+      "mucDo": "Bình thường"
+    }
+  ],
+  "khenthuongkyluat": [
+    {
+      "id": "KTKL001",
+      "quannhanId": "QN001",
+      "loai": "Khen thưởng",
+      "hinhThuc": "Giấy khen",
+      "lyDo": "Hoàn thành xuất sắc nhiệm vụ",
+      "soQuyetDinh": "123/QĐ-LĐ",
+      "ngayQuyetDinh": "2026-12-22",
+      "capQuyetDinh": "Lữ đoàn trưởng",
+      "trangThai": "",
+      "ghiChu": ""
+    },
+    {
+      "id": "KTKL002",
+      "quannhanId": "QN001",
+      "loai": "Kỷ luật",
+      "hinhThuc": "Khiển trách",
+      "lyDo": "Ví dụ dữ liệu minh họa",
+      "soQuyetDinh": "12/QĐ-ĐĐ",
+      "ngayQuyetDinh": "2026-03-10",
+      "capQuyetDinh": "Đại đội trưởng",
+      "trangThai": "completed",
+      "ghiChu": "Đã chấp hành xong"
+    }
+  ],
+  "giaoducchinhtri": [
+    {
+      "id": "GDCT001",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "noiDungHocTap": "Giáo dục chính trị",
+      "thoiGian": "2026",
+      "diemSo": null,
+      "ketQua": "Khá",
+      "nhanXet": "",
+      "nguoiDanhGia": ""
+    }
+  ],
+  "nhanxetdangvien": [
+    {
+      "id": "NX001",
+      "quannhanId": "QN001",
+      "ngayNhanXet": "2026-12-20",
+      "nguoiNhanXet": "",
+      "chucVuNguoiNhanXet": "",
+      "noiDungNhanXet": "",
+      "ketQua": "",
+      "ghiChu": ""
+    }
+  ],
+  "nhiemvu": [
+    {
+      "id": "NV001",
+      "quannhanId": "QN001",
+      "donViId": "DV001",
+      "tenNhiemVu": "",
+      "noiDung": "",
+      "ngayBatDau": "",
+      "ngayKetThuc": "",
+      "mucDoHoanThanh": "",
+      "ketQua": "",
+      "nhanXet": ""
+    }
+  ],
+  "danhmuc": {
+    "loaiQuanNhan": [
+      "Sĩ quan",
+      "Quân nhân chuyên nghiệp",
+      "Hạ sĩ quan - Binh sĩ"
+    ],
+    "trangThaiQuanNhan": [
+      "Đang công tác",
+      "Đi học",
+      "Đi công tác",
+      "Nghỉ phép",
+      "Chờ xuất ngũ",
+      "Đã xuất ngũ",
+      "Chuyển đơn vị"
+    ],
+    "tinhHinhTuTuong": [
+      "Ổn định",
+      "Có biểu hiện cần quan tâm",
+      "Có vấn đề phát sinh"
+    ],
+    "mucDo": [
+      "Bình thường",
+      "Cần quan tâm",
+      "Phức tạp"
+    ],
+    "xepLoai": [
+      "Hoàn thành xuất sắc nhiệm vụ",
+      "Hoàn thành tốt nhiệm vụ",
+      "Hoàn thành nhiệm vụ",
+      "Không hoàn thành nhiệm vụ"
+    ],
+    "ketQuaHocTap": [
+      "Giỏi",
+      "Khá",
+      "Trung bình",
+      "Yếu"
+    ],
+    "loaiKhenThuongKyLuat": [
+      "Khen thưởng",
+      "Kỷ luật"
+    ]
+  }
+}

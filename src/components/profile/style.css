@@ -1,0 +1,463 @@
+
+.soldier-profile {
+    background: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 16px;
+    padding: 24px;
+    color: #1e293b;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.035);
+    overflow: hidden;
+}
+
+/* HEADER */
+
+.soldier-profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.soldier-profile-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.soldier-profile-main-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #164e36, #23764d);
+    color: white;
+}
+
+.soldier-profile-eyebrow {
+    display: block;
+    color: #16804b;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 5px;
+}
+
+.soldier-profile-heading h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 800;
+    color: #172b23;
+}
+
+.soldier-profile-heading p {
+    margin: 5px 0 0;
+    color: #84909d;
+    font-size: 12px;
+}
+
+.soldier-profile-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: #eaf8ef;
+    color: #16804b;
+    border-radius: 30px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #16a34a;
+    border-radius: 50%;
+}
+
+/* IDENTITY */
+
+.soldier-identity {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 23px 20px;
+    margin: 22px 0;
+    background: linear-gradient(110deg, #f0f7f3, #f8fafc);
+    border: 1px solid #e5eee8;
+    border-radius: 13px;
+}
+
+.soldier-avatar {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+}
+
+.soldier-avatar-check {
+    position: absolute;
+    right: -5px;
+    bottom: -4px;
+    background: white;
+    color: #16a34a;
+    border-radius: 50%;
+    display: flex;
+}
+
+.soldier-identity-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.soldier-identity-details h2 {
+    margin: 0 0 10px;
+    color: #183c2b;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.soldier-identity-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.soldier-identity-meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.soldier-identity-unit {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #176b42;
+    background: white;
+    border: 1px solid #e1ebe4;
+    padding: 10px 13px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* SECTIONS */
+
+.soldier-section {
+    margin-top: 27px;
+}
+
+.soldier-section-title {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 16px;
+}
+
+.section-title-icon {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+}
+
+.section-title-icon.blue {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.section-title-icon.green {
+    color: #15803d;
+    background: #ecfdf3;
+}
+
+.section-title-icon.orange {
+    color: #d97706;
+    background: #fff7ed;
+}
+
+.soldier-section-title h4 {
+    margin: 0;
+    color: #253548;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.soldier-section-title p {
+    margin: 4px 0 0;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* INFO GRID */
+
+.soldier-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.military-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.soldier-info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 11px;
+    transition: all 0.2s ease;
+}
+
+.soldier-info-item:hover {
+    border-color: #b8d9c4;
+    background: #fbfefc;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(22, 101, 52, 0.06);
+}
+
+.soldier-info-icon {
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+}
+
+.soldier-info-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.soldier-info-icon.green {
+    background: #ecfdf3;
+    color: #15803d;
+}
+
+.soldier-info-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.soldier-info-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.soldier-info-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.soldier-info-content span {
+    color: #8995a5;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.soldier-info-content strong {
+    color: #253548;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* POLITICAL STATUS */
+
+.soldier-status-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.soldier-status-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px;
+    border: 1px solid #edf0f4;
+    border-radius: 11px;
+}
+
+.status-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 10px;
+}
+
+.status-icon.active {
+    background: #ecfdf3;
+    color: #15803d;
+}
+
+.status-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.status-info span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.status-info strong {
+    color: #334155;
+    font-size: 12px;
+}
+
+.status-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.status-badge.success {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.status-badge.neutral {
+    color: #64748b;
+    background: #f1f5f9;
+}
+
+/* COMPLETION */
+
+.soldier-completion {
+    margin-top: 26px;
+    padding: 17px;
+    background: #f8fafc;
+    border: 1px solid #edf0f4;
+    border-radius: 11px;
+}
+
+.completion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.completion-header > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-size: 12px;
+}
+
+.completion-percent {
+    color: #16804b;
+    font-size: 14px;
+}
+
+.completion-track {
+    height: 7px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.completion-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #166534, #22a05a);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.soldier-completion > span {
+    display: block;
+    margin-top: 9px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .soldier-profile {
+        padding: 17px;
+    }
+
+    .military-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .soldier-identity {
+        flex-wrap: wrap;
+    }
+
+    .soldier-identity-unit {
+        width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .soldier-profile-header {
+        align-items: flex-start;
+    }
+
+    .soldier-profile-status {
+        font-size: 0;
+        padding: 9px;
+    }
+
+    .soldier-profile-status .status-dot {
+        width: 9px;
+        height: 9px;
+    }
+
+    .soldier-profile-heading h3 {
+        font-size: 14px;
+    }
+
+    .soldier-profile-heading p {
+        font-size: 10px;
+    }
+
+    .soldier-info-grid,
+    .military-grid,
+    .soldier-status-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .soldier-identity-details h2 {
+        font-size: 18px;
+    }
+
+    .soldier-identity-meta {
+        gap: 9px;
+        flex-direction: column;
+    }
+}

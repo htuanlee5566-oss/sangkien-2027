@@ -1,0 +1,716 @@
+
+.soldier-scoring-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    color: #26364a;
+}
+
+/* HEADER */
+
+.scp-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 24px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+}
+
+.scp-breadcrumb {
+    margin-bottom: 15px;
+    color: #8793a4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.scp-person {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.scp-avatar {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #315b8c;
+    background: #edf4fb;
+    border-radius: 12px;
+}
+
+.scp-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.scp-person h2 {
+    margin: 0 0 6px;
+    color: #1e344e;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.scp-person p {
+    margin: 0 0 5px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.scp-person span {
+    color: #315b8c;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.scp-refresh {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    color: #315b8c;
+    background: #f1f6fb;
+    border: 1px solid #dce7f2;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+/* PERIOD */
+
+.scp-period {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 20px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 10px;
+}
+
+.scp-period-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #315b8c;
+}
+
+.scp-period-label div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.scp-period-label strong {
+    color: #334155;
+    font-size: 12px;
+}
+
+.scp-period-label span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.scp-period-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.scp-period-controls select {
+    min-width: 115px;
+    padding: 9px 12px;
+    color: #334155;
+    background: #fff;
+    border: 1px solid #dce3eb;
+    border-radius: 7px;
+    outline: none;
+}
+
+/* SECTION HEADING */
+
+.scp-section-heading,
+.scp-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.scp-section-heading {
+    margin-bottom: 14px;
+}
+
+.scp-section-heading h3,
+.scp-panel-heading h3 {
+    margin: 0;
+    color: #263c55;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.scp-section-heading p,
+.scp-panel-heading p {
+    margin: 5px 0 0;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.scp-score-scale {
+    padding: 6px 10px;
+    color: #64748b;
+    background: #f1f5f9;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+/* SCORE CARDS */
+
+.scp-score-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.scp-score-card {
+    padding: 19px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 11px;
+    box-shadow: 0 2px 8px rgba(30, 50, 75, .025);
+}
+
+.scp-score-card-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.scp-score-card-top > span {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .3px;
+}
+
+.scp-score-icon {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+}
+
+.scp-score-icon.blue {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.scp-score-icon.red {
+    color: #dc2626;
+    background: #fef2f2;
+}
+
+.scp-score-icon.green {
+    color: #15803d;
+    background: #f0fdf4;
+}
+
+.scp-score-value {
+    margin-top: 19px;
+    color: #263c55;
+    font-size: 35px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.scp-score-value small {
+    margin-left: 5px;
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.scp-score-value.deduction {
+    color: #dc4545;
+}
+
+.scp-score-value.remaining {
+    color: #16834b;
+}
+
+.scp-score-card > p {
+    margin: 9px 0 0;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* PROGRESS */
+
+.scp-score-progress {
+    margin-top: 14px;
+    padding: 16px 19px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 10px;
+}
+
+.scp-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.scp-progress-heading strong {
+    color: #16834b;
+    font-size: 12px;
+}
+
+.scp-progress-track {
+    width: 100%;
+    height: 9px;
+    overflow: hidden;
+    background: #edf1f5;
+    border-radius: 20px;
+}
+
+.scp-progress-fill {
+    height: 100%;
+    background: #249b65;
+    border-radius: 20px;
+    transition: width .3s ease;
+}
+
+/* PANEL */
+
+.scp-panel {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 11px;
+}
+
+.scp-panel-heading {
+    padding: 19px 21px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.scp-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.scp-panel-icon {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+}
+
+.scp-panel-icon.red {
+    color: #dc4545;
+    background: #fef2f2;
+}
+
+.scp-panel-icon.blue {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.scp-count {
+    padding: 6px 10px;
+    color: #64748b;
+    background: #f1f5f9;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+/* SCORE HISTORY */
+
+.scp-record-list {
+    display: flex;
+    flex-direction: column;
+    padding: 5px 21px;
+}
+
+.scp-record-item {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr) 85px;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.scp-record-item:last-child {
+    border-bottom: none;
+}
+
+.scp-record-date {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.scp-record-content strong {
+    color: #334155;
+    font-size: 12px;
+}
+
+.scp-record-content p {
+    margin: 5px 0;
+    color: #475569;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.scp-record-content small {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.scp-record-deduction {
+    color: #dc4545;
+    font-size: 19px;
+    font-weight: 750;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.scp-record-deduction small {
+    display: block;
+    margin-top: 3px;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* TASK SUMMARY */
+
+.scp-task-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding: 17px 20px;
+}
+
+.scp-task-summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 14px;
+    background: #f8fafc;
+    border: 1px solid #edf0f4;
+    border-radius: 9px;
+}
+
+.scp-task-summary-item span {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.scp-task-summary-item strong {
+    color: #334155;
+    font-size: 23px;
+}
+
+.scp-task-summary-item.completed strong {
+    color: #15803d;
+}
+
+.scp-task-summary-item.progress strong {
+    color: #2563eb;
+}
+
+.scp-task-summary-item.unfinished strong {
+    color: #dc4545;
+}
+
+/* TASK LIST */
+
+.scp-task-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 21px;
+    border-top: 1px solid #edf0f4;
+}
+
+.scp-task-list-heading h4 {
+    margin: 0;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.scp-task-list-heading span {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.scp-task-list {
+    display: flex;
+    flex-direction: column;
+    padding: 0 21px 15px;
+}
+
+.scp-task-item {
+    display: flex;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.scp-task-item:last-child {
+    border-bottom: none;
+}
+
+.scp-task-index {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #315b8c;
+    background: #eff5fb;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.scp-task-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.scp-task-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.scp-task-title > strong {
+    color: #334155;
+    font-size: 13px;
+}
+
+.scp-task-content > p {
+    margin: 8px 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.scp-task-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+    margin-top: 9px;
+}
+
+.scp-task-meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.scp-task-result {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 9px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.scp-task-result strong {
+    color: #334155;
+}
+
+.scp-task-comment {
+    margin-top: 8px;
+    padding: 9px 11px;
+    color: #64748b;
+    background: #f8fafc;
+    border-left: 3px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+/* TASK STATUS */
+
+.scp-task-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.scp-status-good {
+    color: #a16207;
+    background: #fef9c3;
+}
+
+.scp-status-completed {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.scp-status-progress {
+    color: #1d4ed8;
+    background: #dbeafe;
+}
+
+.scp-status-unfinished {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+.scp-status-pending {
+    color: #64748b;
+    background: #f1f5f9;
+}
+
+/* EMPTY, LOADING, ERROR */
+
+.scp-empty,
+.scp-empty-page,
+.scp-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 9px;
+    padding: 35px 20px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+.scp-empty strong,
+.scp-empty-page h3 {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+}
+
+.scp-empty span,
+.scp-empty-page p {
+    max-width: 420px;
+    margin: 0;
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.scp-empty-page {
+    min-height: 300px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+}
+
+.scp-loading {
+    min-height: 200px;
+    flex-direction: row;
+    font-size: 12px;
+}
+
+.scp-error {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 15px;
+    color: #b91c1c;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .scp-score-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .scp-task-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .scp-header,
+    .scp-period {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .scp-refresh {
+        align-self: flex-start;
+    }
+
+    .scp-period-controls {
+        width: 100%;
+    }
+
+    .scp-period-controls select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .scp-record-item {
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+    }
+
+    .scp-record-date {
+        grid-column: 1 / -1;
+    }
+
+    .scp-task-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .scp-task-title {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .scp-task-list-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .scp-panel-heading {
+        align-items: flex-start;
+    }
+}
